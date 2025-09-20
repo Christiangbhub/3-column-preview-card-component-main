@@ -1,3 +1,6 @@
+** LIVE SITE: ** https://christiangbhub.github.io/3-column-preview-card-component-main/
+Github: https://github.com/Christiangbhub/3-column-preview-card-component-main
+
 # Frontend Mentor - 3-column preview card component
 
 ![Design preview for the 3-column preview card component coding challenge](preview.jpg)
